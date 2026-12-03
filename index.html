@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f766e" />
+  <title>纺织设备采购雷达</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">采购情报</p>
+      <h1>纺织设备采购雷达</h1>
+    </div>
+    <span class="demo-badge">演示数据</span>
+  </header>
+
+  <main>
+    <section class="search-panel">
+      <label for="keyword">搜索设备或项目</label>
+      <div class="search-row">
+        <input id="keyword" type="search" placeholder="例如：细纱机、并条机、山东" />
+        <button id="searchButton" type="button">搜索</button>
+      </div>
+
+      <div class="filters">
+        <select id="region" aria-label="地区">
+          <option value="">全国</option>
+          <option>山东</option><option>河南</option><option>江苏</option>
+          <option>浙江</option><option>安徽</option><option>河北</option>
+        </select>
+        <select id="type" aria-label="公告类型">
+          <option value="">全部公告</option>
+          <option>招标</option><option>采购意向</option><option>中标</option>
+        </select>
+        <select id="equipment" aria-label="设备类型">
+          <option value="">全部设备</option>
+          <option>清棉</option><option>梳棉</option><option>并条</option>
+          <option>粗纱</option><option>细纱</option><option>络筒</option>
+          <option>成套生产线</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="summary" aria-label="统计信息">
+      <div><strong id="totalCount">0</strong><span>条结果</span></div>
+      <div><strong id="tenderCount">0</strong><span>招标</span></div>
+      <div><strong id="intentCount">0</strong><span>采购意向</span></div>
+      <div><strong id="awardCount">0</strong><span>中标</span></div>
+    </section>
+
+    <section id="results" class="results" aria-live="polite"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
